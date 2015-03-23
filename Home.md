@@ -36,7 +36,7 @@ You could also see the detailed usage info with `rpmdeptree -h`
 Done
 ```
 
-##Example
+###Example 1
 
 You have `git-1.7.1-2.el6_0.1.x86_64.rpm` in your `git` directory
 
@@ -60,6 +60,35 @@ And you want to check what dependencies are lacking. You could use:
 ```
 
 You will know `perl-Git = 1.7.1-2.el6_0.1` is needed. So you need to download and install `perl-Git = 1.7.1-2.el6_0.1` first before you could install `git-1.7.1-2.el6_0.1.x86_64.rpm`.
+
+###Example 2
+
+```bash
+[http]$ ls
+apr-devel-1.3.9-3.el6_1.2.x86_64.rpm       httpd-2.2.15-28.el6_4.x86_64.rpm
+apr-util-devel-1.3.9-3.el6_0.1.x86_64.rpm  httpd-debuginfo-2.2.15-28.el6_4.x86_64.rpm
+apr-util-ldap-1.3.9-3.el6_0.1.x86_64.rpm   httpd-devel-2.2.15-15.el6.i686.rpm
+cyrus-sasl-devel-2.1.23-13.el6.x86_64.rpm  httpd-devel-2.2.15-28.el6_4.x86_64.rpm
+db4-cxx-4.7.25-16.el6.x86_64.rpm           httpd-manual-2.2.15-28.el6_4.noarch.rpm
+db4-devel-4.7.25-16.el6.x86_64.rpm         httpd-tools-2.2.15-28.el6_4.x86_64.rpm
+expat-devel-2.0.1-9.1.el6.x86_64.rpm       openldap-devel-2.4.23-20.el6.x86_64.rpm
+[http]$ rpmdeptree apr-util-devel-1.3.9-3.el6_0.1.x86_64.rpm
+|
+|-apr-util-devel-1.3.9-3.el6_0.1.x86_64.rpm
+    |
+    |-apr-devel-1.3.9-3.el6_1.2.x86_64.rpm
+        |
+        |-apr = 1.3.9-3.el6_1.2 (is needed)
+    |
+    |-expat-devel-2.0.1-9.1.el6.x86_64.rpm
+        |
+        |-expat = 2.0.1-9.1.el6 (is needed)
+    |
+    |-pkgconfig(apr-1) (is needed)
+----------------------------------------
+Done
+```
+
 
 #Install
 
