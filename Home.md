@@ -35,5 +35,5 @@ And you want to check what dependencies are lacking. You could use:
     Done
 ```
 
-You will know `perl-Git = 1.7.1-2.el6_0.1` is needed.
+You will know `perl-Git = 1.7.1-2.el6_0.1` is needed. So you need to download and isntall `perl-Git = 1.7.1-2.el6_0.1` first before you could install `git-1.7.1-2.el6_0.1.x86_64.rpm`.
 
