@@ -16,6 +16,11 @@ While `rpmdeptree` can give you a clear view of this "tree"
 
 #Usage
 
+1. `cd` to the directory where you packages locate
+2. use `rpmdeptree <package name>` to see the result
+
+You could also see the detailed usage info with `rpmdeptree -h`
+
 ```bash
 [tmp]$ rpmdeptree -h
 
@@ -31,7 +36,9 @@ While `rpmdeptree` can give you a clear view of this "tree"
 Done
 ```
 
-For example, you have `git-1.7.1-2.el6_0.1.x86_64.rpm` in your `git` directory
+##Example
+
+You have `git-1.7.1-2.el6_0.1.x86_64.rpm` in your `git` directory
 
 ```bash
    [git]$ ls
