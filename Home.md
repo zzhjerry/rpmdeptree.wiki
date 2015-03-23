@@ -16,8 +16,10 @@ While `rpmdeptree` can give you a clear view of this "tree"
 
 For example, you have `git-1.7.1-2.el6_0.1.x86_64.rpm` in your `git` directory
 
+```bash
    [git]$ ls
    git-1.7.1-2.el6_0.1.x86_64.rpm
+```
 
 And you want to check what dependencies are lacking. You could use:
 
