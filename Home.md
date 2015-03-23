@@ -16,6 +16,21 @@ While `rpmdeptree` can give you a clear view of this "tree"
 
 #Usage
 
+```bash
+[tmp]$ rpmdeptree -h
+
+    Usage:
+        1. rpmdeptree package1 [package2 package3 ...]
+        2. rpmdeptree *
+
+
+    options:
+        -h, --help : print this help page
+        -l, --list : list the rpm files with chosen architectures(e.g. x86_64) (others not avaliable yet)
+
+Done
+```
+
 For example, you have `git-1.7.1-2.el6_0.1.x86_64.rpm` in your `git` directory
 
 ```bash
@@ -46,4 +61,4 @@ You will know `perl-Git = 1.7.1-2.el6_0.1` is needed. So you need to download an
 
 Then you could feel free to use it. 
 
-Note, you need to first change your working directory to the same directory where the rpm package you want to check locates before you use it.
+Note, this version only work with package with architecture of `x86_64` currently.
