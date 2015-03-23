@@ -1,7 +1,35 @@
 Welcome to the rpmdeptree wiki!
 
+#Introduction
+
+The `.rpm` packaging technology is adopted by many Linux distributors like Red Hat, Fedora, CentOS. Normally if our computer has been installed with the above list operating systems and we want to download or update a software, we need to use `yum install <package name>` or `yum update <package name>` to do so given that our computer is connected to a yum server. The `yum` command line utility will help you solve the dependency issue that this `.rpm` packaging technology will normally face.
+
+But when your computer don't have a yum repository yet or you need to install a package that lack dependencies on yum server, you need to search the web to download the dependencies for your software manually. This process is always tedious because you don't know what dependencies are you lacking of from the "bottom of the tree".
+
+While `rpmdeptree` can give you a clear view of this "tree"
+
 #What is `rpmdeptree`?
 
-The `.rpm` packaging technology is adopted by many Linux distributors like Red Hat, Fedora, CentOS.
+`rpmdeptree`, short for "rpm dependency tree",  is a command line tool that can give you a "tree" view of the required dependencies for a given rpm package whenever the dependency is missing or existing in the current directory. The "current directory" here means the directory where the rpm package you want to install locates.
 
-`rpmdeptree` is a command line tool that can give you a "tree" view of the missing dependencies for a given rpm package.
+#Usage
+
+For example, you have `git-1.7.1-2.el6_0.1.x86_64.rpm` in your `git` directory
+
+   [git]$ ls
+   git-1.7.1-2.el6_0.1.x86_64.rpm
+
+And you want to check what dependencies are lacking. You could use:
+
+    [git]$ ls
+    git-1.7.1-2.el6_0.1.x86_64.rpm
+    [git]$ rpmdeptree git-1.7.1-2.el6_0.1.x86_64.rpm
+    |
+    |-git-1.7.1-2.el6_0.1.x86_64.rpm
+        |
+        |-perl-Git = 1.7.1-2.el6_0.1 (is needed)
+    ----------------------------------------
+    Done
+
+
+
