@@ -23,6 +23,7 @@ For example, you have `git-1.7.1-2.el6_0.1.x86_64.rpm` in your `git` directory
 
 And you want to check what dependencies are lacking. You could use:
 
+```bash
     [git]$ ls
     git-1.7.1-2.el6_0.1.x86_64.rpm
     [git]$ rpmdeptree git-1.7.1-2.el6_0.1.x86_64.rpm
@@ -32,6 +33,7 @@ And you want to check what dependencies are lacking. You could use:
         |-perl-Git = 1.7.1-2.el6_0.1 (is needed)
     ----------------------------------------
     Done
+```
 
-
+You will know `perl-Git = 1.7.1-2.el6_0.1` is needed.
 
