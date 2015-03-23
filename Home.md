@@ -8,7 +8,7 @@ Normally if our computer has been installed with the above list operating system
 
 But when your computer don't have a yum repository yet or you need to install a package that lack dependencies on yum server, you need to search the web to download the dependencies for your software manually. This process is always tedious because you don't know what dependencies are you lacking of from the "bottom of the tree".
 
-While `rpmdeptree` can give you a clear view of this "tree"
+While `rpmdeptree` can give you a clear view of this "tree".
 
 #What is `rpmdeptree`?
 
